@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFF8E1"
+        android:padding="10dp"
+        android:text="Notice: Tap any bill below to view full details, edit, or delete."
+        android:textColor="@color/text_dark"
+        android:textSize="13sp"
+        android:layout_marginBottom="12dp" />
+
+    <ListView
+        android:id="@+id/lvBills"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:dividerHeight="8dp" />
+
+</LinearLayout>
